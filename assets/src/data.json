@@ -211,21 +211,21 @@
    },
    {
     "start": "2026-11-22",
-    "count": 74
+    "count": 85
    }
   ],
-  "total": 2673,
-  "active_days": 133,
+  "total": 2684,
+  "active_days": 134,
   "longest_streak": 21
  },
- "merged_outside": 170,
+ "merged_outside": 173,
  "repos": {
   "nordstjernen-web/nordstjernen-sol-browser": {
    "stars": 239,
-   "merged": 75,
+   "merged": 77,
    "open": 0,
-   "latest_title": "XML: keep the local name of prefixed SVG and MathML elements",
-   "latest_merged": "2026-11-27"
+   "latest_title": "Layout: let 'right' win over 'left' for positioned boxes in an rtl containing block",
+   "latest_merged": "2026-11-28"
   },
   "getsentry/relay": {
    "stars": 404,
@@ -243,12 +243,12 @@
   },
   "nordstjernen-web/southstar-browser": {
    "stars": 33,
-   "merged": 8,
+   "merged": 9,
    "open": 0,
-   "latest_title": "Fall back through the page's font-family list",
-   "latest_merged": "2026-11-25"
+   "latest_title": "Record inherited values in the cascade for SVG use instances",
+   "latest_merged": "2026-11-28"
   }
  },
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "reviewed_public": 111
 }
