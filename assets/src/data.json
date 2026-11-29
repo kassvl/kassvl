@@ -2,10 +2,6 @@
  "calendar": {
   "weeks": [
    {
-    "start": "2025-11-23",
-    "count": 10
-   },
-   {
     "start": "2025-11-30",
     "count": 0
    },
@@ -195,11 +191,11 @@
    },
    {
     "start": "2026-10-25",
-    "count": 227
+    "count": 226
    },
    {
     "start": "2026-11-01",
-    "count": 39
+    "count": 38
    },
    {
     "start": "2026-11-08",
@@ -212,10 +208,14 @@
    {
     "start": "2026-11-22",
     "count": 85
+   },
+   {
+    "start": "2026-11-29",
+    "count": 0
    }
   ],
-  "total": 2684,
-  "active_days": 134,
+  "total": 2682,
+  "active_days": 133,
   "longest_streak": 21
  },
  "merged_outside": 173,
@@ -242,13 +242,13 @@
    "latest_merged": "2026-10-20"
   },
   "nordstjernen-web/southstar-browser": {
-   "stars": 33,
+   "stars": 34,
    "merged": 9,
    "open": 0,
    "latest_title": "Record inherited values in the cascade for SVG use instances",
    "latest_merged": "2026-11-28"
   }
  },
- "updated": "2026-11-28",
- "reviewed_public": 111
+ "updated": "2026-11-29",
+ "reviewed_public": 109
 }
