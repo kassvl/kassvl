@@ -207,28 +207,28 @@
    },
    {
     "start": "2026-11-22",
-    "count": 86
+    "count": 87
    },
    {
     "start": "2026-11-29",
-    "count": 1
+    "count": 6
    }
   ],
-  "total": 2674,
-  "active_days": 134,
+  "total": 2680,
+  "active_days": 136,
   "longest_streak": 21
  },
- "merged_outside": 173,
+ "merged_outside": 174,
  "repos": {
   "nordstjernen-web/nordstjernen-sol-browser": {
-   "stars": 239,
-   "merged": 77,
+   "stars": 240,
+   "merged": 78,
    "open": 0,
-   "latest_title": "Layout: let 'right' win over 'left' for positioned boxes in an rtl containing block",
-   "latest_merged": "2026-11-28"
+   "latest_title": "Layout: measure an img without a source as 0px wide",
+   "latest_merged": "2026-12-01"
   },
   "getsentry/relay": {
-   "stars": 404,
+   "stars": 405,
    "merged": 6,
    "open": 0,
    "latest_title": "feat(unreal): Add a stack trace from the crash context when there is no minidump",
@@ -249,6 +249,6 @@
    "latest_merged": "2026-11-28"
   }
  },
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "reviewed_public": 109
 }
