@@ -211,14 +211,14 @@
    },
    {
     "start": "2026-11-29",
-    "count": 10
+    "count": 30
    }
   ],
-  "total": 2684,
-  "active_days": 139,
+  "total": 2704,
+  "active_days": 140,
   "longest_streak": 21
  },
- "merged_outside": 174,
+ "merged_outside": 176,
  "repos": {
   "nordstjernen-web/nordstjernen-sol-browser": {
    "stars": 240,
@@ -242,13 +242,13 @@
    "latest_merged": "2026-10-20"
   },
   "nordstjernen-web/southstar-browser": {
-   "stars": 33,
+   "stars": 37,
    "merged": 9,
    "open": 0,
    "latest_title": "Record inherited values in the cascade for SVG use instances",
    "latest_merged": "2026-11-28"
   }
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "reviewed_public": 109
 }
