@@ -2,10 +2,6 @@
  "calendar": {
   "weeks": [
    {
-    "start": "2025-11-30",
-    "count": 0
-   },
-   {
     "start": "2025-12-07",
     "count": 0
    },
@@ -211,17 +207,21 @@
    },
    {
     "start": "2026-11-29",
-    "count": 30
+    "count": 31
+   },
+   {
+    "start": "2026-12-06",
+    "count": 0
    }
   ],
-  "total": 2704,
+  "total": 2705,
   "active_days": 140,
   "longest_streak": 21
  },
  "merged_outside": 176,
  "repos": {
   "nordstjernen-web/nordstjernen-sol-browser": {
-   "stars": 240,
+   "stars": 241,
    "merged": 78,
    "open": 0,
    "latest_title": "Layout: measure an img without a source as 0px wide",
@@ -242,13 +242,13 @@
    "latest_merged": "2026-10-20"
   },
   "nordstjernen-web/southstar-browser": {
-   "stars": 37,
+   "stars": 42,
    "merged": 9,
    "open": 0,
    "latest_title": "Record inherited values in the cascade for SVG use instances",
    "latest_merged": "2026-11-28"
   }
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "reviewed_public": 109
 }
